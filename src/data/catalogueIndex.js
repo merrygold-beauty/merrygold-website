@@ -652,7 +652,7 @@ export default [
   },
   {
     "id": "massage-aroma-cryo-sphere",
-    "name": "Aroma Dreamscape",
+    "name": "Aroma Cryo-Sphere Massage",
     "kind": "treatment",
     "pence": 9000,
     "duration": "1 hour",
@@ -862,7 +862,7 @@ export default [
   },
   {
     "id": "massage-scandinavian-bliss",
-    "name": "Scandinavian Bliss",
+    "name": "Swedish Cryo-Sphere Massage",
     "kind": "treatment",
     "pence": 9500,
     "duration": "1 hour",
@@ -872,7 +872,7 @@ export default [
   },
   {
     "id": "massage-tension-relief",
-    "name": "Core Relief",
+    "name": "Full Body Tension Relief Massage",
     "kind": "treatment",
     "pence": 9500,
     "duration": "1 hour",
@@ -882,7 +882,7 @@ export default [
   },
   {
     "id": "massage-back-leg-relaxation",
-    "name": "Back in Balance",
+    "name": "Back and Leg Relaxation Massage",
     "kind": "treatment",
     "pence": 6000,
     "duration": "45 mins",
@@ -932,7 +932,7 @@ export default [
   },
   {
     "id": "addon-face-neck-decollete-massage",
-    "name": "Face, Neck & Décolleté Massage (Add-on)",
+    "name": "Face, Neck and Neckline Massage (Add-on)",
     "kind": "treatment",
     "pence": 2200,
     "duration": "15 mins",
@@ -942,7 +942,7 @@ export default [
   },
   {
     "id": "addon-face-warm-oil-scalp-massage",
-    "name": "Face & Warm Oil Scalp Massage (Add-on)",
+    "name": "Warm Oil Face and Scalp Massage (Add-on)",
     "kind": "treatment",
     "pence": 2200,
     "duration": "15 mins",
@@ -952,7 +952,7 @@ export default [
   },
   {
     "id": "addon-feet-hand-massage",
-    "name": "Feet & Hand Massage (Add-on)",
+    "name": "Pressure-Point Hand and Foot Massage (Add-on)",
     "kind": "treatment",
     "pence": 2200,
     "duration": "15 mins",
@@ -962,7 +962,7 @@ export default [
   },
   {
     "id": "package-mystery-of-the-divine",
-    "name": "Mystery of the Divine",
+    "name": "50-Minute Treatment of Your Choice",
     "kind": "treatment",
     "pence": 10000,
     "duration": "50 mins",
@@ -972,7 +972,7 @@ export default [
   },
   {
     "id": "package-glow-me-up",
-    "name": "Glow Me Up",
+    "name": "Face Massage and Scalp Mud Treatment",
     "kind": "treatment",
     "pence": 10000,
     "duration": "1 hour",
@@ -982,7 +982,7 @@ export default [
   },
   {
     "id": "package-signature-reset",
-    "name": "Signature Reset",
+    "name": "Back, Hand and Foot Massage with Cryo-Spheres",
     "kind": "treatment",
     "pence": 9500,
     "duration": "50 mins",
@@ -992,7 +992,7 @@ export default [
   },
   {
     "id": "package-zen-day",
-    "name": "Zen Day (for two)",
+    "name": "Back, Neck and Shoulder Massage for Two",
     "kind": "treatment",
     "pence": 17300,
     "duration": "45 mins",

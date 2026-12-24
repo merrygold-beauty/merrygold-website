@@ -21,7 +21,7 @@ function getLocalKnowledgeReply(userMessage) {
   }
 
   if (msg.includes("massage")) {
-    return `We offer Swedish massage (${price("other-relaxing-swedish-massage-30")} for 30 mins, ${price("other-relaxing-swedish-massage-60")} for 1 hour), Deep Tissue massage (${price("other-deep-tissue-massage-30")} for 30 mins, ${price("other-deep-tissue-massage-60")} for 1 hour), Hot Stone massage (${price("massage-hot-stone")} for 1 hour), the Aroma Dreamscape (${price("massage-aroma-cryo-sphere")}) and Couple Massage (${price("other-couple-massage")}). Would you like to book a massage?`;
+    return `We offer Swedish massage (${price("other-relaxing-swedish-massage-30")} for 30 mins, ${price("other-relaxing-swedish-massage-60")} for 1 hour), Deep Tissue massage (${price("other-deep-tissue-massage-30")} for 30 mins, ${price("other-deep-tissue-massage-60")} for 1 hour), Hot Stone massage (${price("massage-hot-stone")} for 1 hour), Aroma Cryo-Sphere massage (${price("massage-aroma-cryo-sphere")}) and Couple Massage (${price("other-couple-massage")}). Would you like to book a massage?`;
   }
 
   if (msg.includes("facial") || msg.includes("skin") || msg.includes("peel") || msg.includes("glow")) {
