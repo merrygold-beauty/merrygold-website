@@ -2210,7 +2210,7 @@ export const treatments = [
   },
   {
     id: "massage-scandinavian-bliss",
-    slug: "massage-scandinavian-bliss",
+    slug: "massage-swedish-cryo-sphere",
     name: "Swedish Cryo-Sphere Massage",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
@@ -2435,7 +2435,7 @@ export const treatments = [
   },
   {
     id: "package-mystery-of-the-divine",
-    slug: "package-mystery-of-the-divine",
+    slug: "package-treatment-of-your-choice",
     name: "50-Minute Treatment of Your Choice",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
@@ -2453,7 +2453,7 @@ export const treatments = [
   },
   {
     id: "package-glow-me-up",
-    slug: "package-glow-me-up",
+    slug: "package-face-massage-scalp-mud",
     name: "Face Massage and Scalp Mud Treatment",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
@@ -2471,7 +2471,7 @@ export const treatments = [
   },
   {
     id: "package-signature-reset",
-    slug: "package-signature-reset",
+    slug: "package-back-hand-foot-cryo-spheres",
     name: "Back, Hand and Foot Massage with Cryo-Spheres",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
@@ -2489,7 +2489,7 @@ export const treatments = [
   },
   {
     id: "package-zen-day",
-    slug: "package-zen-day",
+    slug: "package-back-neck-shoulder-for-two",
     name: "Back, Neck and Shoulder Massage for Two",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
