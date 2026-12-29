@@ -2181,7 +2181,7 @@ export const treatments = [
   {
     id: "massage-sensory",
     slug: "massage-sensory",
-    name: "Sensory Massage",
+    name: "Sensoria Massage",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
     subcategory: "Massage",
@@ -2211,7 +2211,7 @@ export const treatments = [
   {
     id: "massage-scandinavian-bliss",
     slug: "massage-swedish-cryo-sphere",
-    name: "Swedish Cryo-Sphere Massage",
+    name: "Swedish Cryo-Globe Massage",
     category: "massage-wellbeing",
     categoryName: "Massage & Wellbeing",
     subcategory: "Massage",

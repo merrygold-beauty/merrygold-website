@@ -852,7 +852,7 @@ export default [
   },
   {
     "id": "massage-sensory",
-    "name": "Sensory Massage",
+    "name": "Sensoria Massage",
     "kind": "treatment",
     "pence": 5500,
     "duration": "50 mins",
@@ -862,7 +862,7 @@ export default [
   },
   {
     "id": "massage-scandinavian-bliss",
-    "name": "Swedish Cryo-Sphere Massage",
+    "name": "Swedish Cryo-Globe Massage",
     "kind": "treatment",
     "pence": 9500,
     "duration": "1 hour",

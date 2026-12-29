@@ -148,8 +148,8 @@ export const treatmentGuides = {
     notice: "Treatment is subject to consultation and suitability, and massage is not a substitute for medical diagnosis or treatment."
   },
   "sensory-massage": {
-    name: "Sensory massage",
-    intro: "Sensory massage is designed to engage the senses through therapeutic touch, calming aromas, relaxing music and a peaceful treatment environment. Massage pressure and technique are personalised to your comfort and preferences.",
+    name: "Sensoria massage",
+    intro: "Sensoria massage is designed to engage the senses through therapeutic touch, calming aromas, relaxing music and a peaceful treatment environment. Massage pressure and technique are personalised to your comfort and preferences.",
     suitableFor: "May suit adults who want to relax and unwind, experience everyday muscular tension, or want some dedicated self-care time.",
     notSuitableFor: "Treatment may need to be postponed if you are currently unwell, have a fever, an active infection or an acute injury, and clients with certain medical conditions may need advice from a healthcare professional first.",
     before: [
@@ -176,7 +176,7 @@ export const treatmentGuides = {
       "60 minutes is a full body session, the complete sensory experience.",
       "90 minutes is an extended head to toe ritual for clients wanting more time to unwind."
     ],
-    notice: "Treatment is subject to consultation and suitability. Sensory massage is intended for relaxation and wellbeing and is not a substitute for medical diagnosis or treatment."
+    notice: "Treatment is subject to consultation and suitability. Sensoria massage is intended for relaxation and wellbeing and is not a substitute for medical diagnosis or treatment."
   },
   "foot-facial": {
     name: "Foot facials",
